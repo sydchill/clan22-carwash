@@ -10,9 +10,11 @@ import ContactSection from './components/ContactSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import FloatingBookButton from './components/FloatingBookButton.vue'
 import { siteConfig } from './site.config'
+import { Analytics } from '@vercel/analytics/vue';
 </script>
 
 <template>
+  <Analytics />
   <a class="skip-link" href="#book">Skip to booking</a>
   <SiteHeader />
   <main>
